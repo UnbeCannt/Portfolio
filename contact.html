@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontakt – Hicham Setlaoui</title>
+    <link rel="stylesheet" href="styles.css" /> <!-- Verlinkung zur CSS-Datei -->
+</head>
+<header class="header">
+  <nav class="header-nav">
+      <a href="about.html">Über mich</a>
+      <a href="projects.html">Projekt</a>
+      <a href="index.html">Startseite </a>
+  </nav>
+</header>
+<body>
+
+<main class="main-content"></main>
+  <footer class="footer-modern">
+    <div class="footer-modern-container">
+      <div class="footer-modern-col">
+        <h3>Kontakt</h3>
+        <p>Du hast Interesse oder Fragen? Schreib mir gerneeine E-Mail oder kontaktiere mich über Social Media:</p>
+        <a href="mailto:Hicham.Setlaoui@gmail.com" class="footer-modern-mail">Hicham.Setlaoui@gmail.com</a>
+      </div>
+      <div class="footer-modern-col">
+        <h3>Über dieses Portfolio</h3>
+        <p>
+          Made with <span class="footer-heart">❤</span> in 2025<br>
+          <span class="footer-modern-highlight">Letztes Update: Juli 2025</span>
+        </p>
+      </div>
+      <div class="footer-modern-col">
+        <h3>Socials</h3>
+
+        
+        <div class="footer-modern-social">
+          <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+            <img src="icons/linkedin.svg" alt="LinkedIn" />
+          </a>
+          <a href="https://github.com/UnbeCannt/" target="_blank" aria-label="GitHub">
+            <img src="icons/github.svg" alt="GitHub" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-modern-bottom">
+      <span>&copy; 2025 Hicham Setlaoui</span>
+    </div>
+  </footer>
+  
+
+<script>
+// Lightbox JS wie gehabt
+const images = document.querySelectorAll('.portfolio-item img'); // Selektiere alle Bilder in der Portfolio-Sektion
+const lightbox = document.getElementById('lightbox-overlay'); // Selektiere das Lightbox-Overlay
+const lightboxImg = document.getElementById('lightbox-img'); // Selektiere das Lightbox-Bild
+// Füge Event-Listener zu jedem Bild hinzu
+images.forEach(img => { // Selektiere jedes Bild
+img.addEventListener('click', function () { // Füge einen Klick-Event-Listener hinzu
+  lightboxImg.src = this.src; // Setze die Quelle des Lightbox-Bildes auf die Quelle des angeklickten Bildes
+  lightboxImg.alt = this.alt; // Setze den Alt-Text des Lightbox-Bildes
+  lightbox.classList.add('active'); // Füge die Klasse 'active' zum Lightbox-Overlay hinzu, um es anzuzeigen
+});
+});
+lightbox.addEventListener('click', function (e) { // Füge einen Klick-Event-Listener zum Lightbox-Overlay hinzu
+if (e.target === lightbox) { // Überprüfe, ob das Overlay selbst angeklickt wurde
+  lightbox.classList.remove('active');  // Entferne die Klasse 'active', um das Overlay auszublenden
+  lightboxImg.src = ''; // Setze die Quelle des Lightbox-Bildes zurück, um es zu leeren
+}
+});
+document.addEventListener('keydown', function (e) { // Füge einen Keydown-Event-Listener zum Dokument hinzu
+if (e.key === 'Escape') {  // Überprüfe, ob die Escape-Taste gedrückt wurde
+  lightbox.classList.remove('active'); // Entferne die Klasse 'active', um das Overlay auszublenden
+  lightboxImg.src = ''; // Setze die Quelle des Lightbox-Bildes zurück, um es zu leeren
+}
+});
+</script>
+</body>
+</html>

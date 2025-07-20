@@ -1,0 +1,790 @@
+  /* Custom font family (index)*/
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0c111d; /* A slightly deeper blue-gray */
+}
+
+/* Animated Gradient Background for Hero */
+.hero-gradient {
+    background: linear-gradient(-45deg, #0c111d, #111827, #0369a1, #0c111d);
+    background-size: 400% 400%;
+    animation: gradient-animation 15s ease infinite;
+}
+
+@keyframes gradient-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Scroll-in Animations */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Lightbox styles */
+.lightbox-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.lightbox-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+.lightbox-img {
+    max-width: 90%;
+    max-height: 85%;
+    border-radius: 8px;
+    box-shadow: 0 0 50px rgba(0, 191, 255, 0.3);
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+}
+.lightbox-overlay.active .lightbox-img {
+    transform: scale(1);
+}
+
+/* =========================
+   Header-Bereich: Für Name & Navigation oben
+   ========================= */
+
+/* Haupt-Header: Flex-Container für Logo/Name und Navigation */
+ /* Benutzerdefinierte Hintergrundfarbe für den Body */
+ body {
+  background-color: #f0f4f8; /* Helle Hintergrundfarbe */
+}
+
+/* Stile für das Lightbox-Overlay */
+.lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.lightbox-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox-img {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 8px;
+  box-shadow: 0 0 50px rgba(0, 191, 255, 0.3);
+  transform: scale(0.95);
+  transition: transform 0.3s ease;
+}
+.lightbox-overlay.active .lightbox-img {
+  transform: scale(1);
+}
+
+/* Header-Navigation */
+.header {
+  display: flex; /* Elemente (z.B. Logo & Navigation) nebeneinander anordnen */
+  justify-content: space-between; /* Abstand zwischen Name links und Navigation rechts */
+  align-items: center; /* Vertikal zentrieren */
+  padding: 0.5rem 1.2rem; /* Innenabstand oben/unten und seitlich */
+ background: linear-gradient(120deg, #073f62 70% , #04659a 30%); /* Farbverlauf */
+  color: #e0e7ef; /* Textfarbe */
+  box-shadow: 0 2px 12px rgba(30,64,175,0.10); /* Schatten unter dem Header */
+  position: relative; /* Für eventuelle absolute Positionierungen von Kindelementen */
+  z-index: 10; /* Überlappt andere Elemente */
+}
+
+
+
+/* Header-Navigation: Links zu den Abschnitten */
+.header-nav {
+  display: flex; /* Navigationslinks nebeneinander */
+  gap: 2.5rem; /* Abstand zwischen Links */
+  font-size: 1.2rem; /* Schriftgröße */
+}
+
+/* Einzelne Navigationslinks */
+.header-nav a {
+  color: #fff; /* Linkfarbe */
+  text-decoration: none; /* Kein Unterstrich */
+  transition: color 0.2s, background 0.2s; /* Weicher Übergang bei Hover */
+  padding: 0.4em 0.8em; /* Innenabstand */
+  border-radius: 6px; /* Abgerundete Ecken */
+}
+
+/* Hover- und Fokus-Effekt für Links */
+.header-nav a:hover,
+.header-nav a:focus {
+  color:snow; /* Akzentfarbe beim Überfahren */
+  background: rgba(255,255,255,0.10); /* Heller Hintergrund beim Hover */
+  outline: 2px solid  #04659a 30%; /* Sichtbare Umrandung für Tastatur-Nutzer */
+}
+
+
+
+/* =========================
+   Body & Grundlayout: Basis-Design
+   ========================= */
+body, html {
+  min-height: 100vh; /* Seite mindestens so hoch wie das Fenster */
+  margin: 0; /* Kein Außenabstand */
+  padding: 0; /* Kein Innenabstand */
+  background: linear-gradient(120deg, #04659a 30%, #073f62 70%); /* Farbverlauf */
+  color: #e0e7ef; /* Standardtextfarbe */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Moderne Schriftarten */
+  box-sizing: border-box; /* Padding und Border werden bei Größenberechnung einbezogen */
+}
+
+/* =========================
+   Hauptbereich: Zentrale Inhaltsfläche
+   ========================= */
+.main-content {
+  max-width: 1480px; /* Maximale Breite */
+  margin: 0 auto; /* Zentriert auf der Seite */
+  padding: 2rem 1rem 1rem 1rem; /* Innenabstand oben und seitlich */
+  width: 100%; /* Volle Breite */
+  display: flex;
+  flex-direction: column; /* Inhalte untereinander */
+}
+
+/* =========================
+   Über mich: Profilbild und Text
+   ========================= */
+.about-layout {
+  display: flex;
+  flex-direction: column; /* Standard: untereinander */
+  gap: 0.5rem; /* Abstand zwischen Bild und Text */
+  align-items: center; /* Zentriert */
+  margin-bottom: 3rem; /* Abstand nach unten */
+  background: linear-gradient(120deg, #073f62 10%, #1e293b 80%);
+  color: #e0e7ef;
+}
+/* Ab 768px: Bild und Text nebeneinander */
+@media (min-width: 768px) {
+  .about-layout {
+    flex-direction: row; /* Nebeneinander */
+    align-items: flex-start; /* Oben ausrichten */
+    gap: 4rem; /* Mehr Abstand */
+  }
+}
+
+/* Profilbild */
+.prof {
+  width: 240px; 
+  height: 340px; 
+  margin-top: 1.5rem; /* Abstand nach oben */
+  border-radius: 20%; /* Rundes Bild */
+  overflow:auto; /* Überlauf verstecken, falls nötig */
+  object-fit: cover; /* Bild füllt Rahmen */
+  box-shadow: 0 6px 24px rgba(44,62,80,0.13); /* Schatten */
+  border: 4px solid #fff; /* Weißer Rahmen */
+  background: linear-gradient(135deg, #e0e7ef 0%, #f8fafc 100%); /* Heller Verlauf */
+  transition: transform 0.25s cubic-bezier(.4,2,.6,1), box-shadow 0.25s; /* Animation bei Hover */
+}
+.prof:hover {
+  transform: scale(1.07); /* Leicht vergrößern */
+  box-shadow: 0 12px 36px rgba(44,62,80,0.18); /* Stärkerer Schatten */
+  border-color: #04659a 30%; /* Rahmenfarbe beim Hover */
+
+}
+
+/* Text-Bereich im "Über mich" */
+.about-section {
+  flex: 1; /* Nimmt restlichen Platz ein */
+  font-size: 2rem; /* Große Schriftgröße */
+}
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: whitesmoke;
+  margin-bottom: 0.8rem;
+}
+.about-text {
+  color: whitesmoke;
+  line-height: 1.8; /* Zeilenhöhe für bessere Lesbarkeit */
+  margin-bottom: 2rem;
+  font-size: 1.6rem;
+}
+
+/* =========================
+   Skills-Bereich: Skills als Karten mit Icons
+   ========================= */
+    /* Titel für den Skills-Bereich */
+.skills-title {
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  color: whitesmoke;
+}
+/* Liste der Skills */
+.skills-list { 
+  display: flex;
+  flex-wrap: wrap; /* Zeilenumbruch bei vielen Skills */
+  gap: 0.8rem;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  list-style: none; /* Keine Standard-Aufzählung */
+}
+
+/* Einzelne Skill-Karte */
+.skill-card { 
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(90deg, #e0e7ef 0%, #04659a 100%);
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.09);
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: transform 0.18s, box-shadow 0.18s, background 0.18s, outline 0.18s;
+  outline: none;
+  position: relative;
+}
+/* Hover-Effekt für Skill-Karten */
+.skill-card:hover, 
+
+/* Fokus-Effekt für Tastatur-Nutzer */
+
+.skill-card:focus-visible {
+  transform: translateY(-4px) scale(1.06); /* Leicht anheben und vergrößern */
+  box-shadow: 0 6px 24px rgba(44,62,80,0.16), 0 0 0 4px #04315044;
+  background: linear-gradient(90deg, #dbeafe 0%, #f0f9ff 100%);
+  outline: none;
+}
+.skill-card:active {
+  transform: scale(0.98); /* Beim Klicken leicht verkleinern */
+}
+/* Dark-Mode-Styles für Skill-Karten */
+@media (prefers-color-scheme: dark) {
+  .skill-card {
+    background: linear-gradient(90deg, #1e293b 0%, #334155 100%);
+    color:  #e0e7ef;
+    box-shadow: 0 2px 8px rgba(30,41,59,0.19);
+  }
+  .skill-card:hover, /* Fokus-Effekt für Tastatur-Nutzer */
+  .skill-card:focus-visible {
+    background: linear-gradient(90deg, #04659a 30%, #1e293b 100%);
+    box-shadow: 0 6px 24px rgba(30,41,59,0.36), 0 0 0 4px  #82cff8 100%;
+  }
+}
+.skill-icon { /* Icon in der Skill-Karte */
+  width: 28px;
+  height: 28px;
+  filter: drop-shadow(0 2px 4px rgba(44,62,80,0.13));
+  border-radius: 50%;
+  background: #fff;
+  padding: 3px;
+}
+
+/* =========================
+   Projekte-Bereich: Projektübersicht und Feature-Liste
+   ========================= */
+   .projects-section {
+    padding: 2mm; /* Abstand innerhalb der Sektion */
+    margin-bottom: 2rem; /* Abstand nach unten */
+}
+
+.project-title {
+    font-size: 1.5rem;
+    color: #bb636e;
+    font-weight: 600;
+    margin-bottom: 0.5rem; /* Abstand nach unten */
+    padding-left: 10px; /* Leichter Innenabstand */
+}
+
+.project-text,
+.project-features {
+    color: whitesmoke;
+    font-size: 1.5rem; /* Schriftgröße für den Text */
+    margin-bottom: 2rem; /* Abstand nach unten */
+    padding-left: 10px; /* Leichter Innenabstand */
+}
+
+.portfolio-section { /* Container für Portfolio */
+    margin-top: 2rem; /* Abstand nach oben */
+    padding: 2mm; /* Abstand innerhalb der Portfolio-Sektion */
+}
+
+.portfolio-grid { /* Grid-Layout für Portfolio-Elemente */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Responsive Spalten */
+    gap: 1rem; /* Abstand zwischen den Karten */
+    padding: 2mm; /* Abstand innerhalb der Grid */
+}
+/* Einzelnes Portfolio-Element */
+.portfolio-item {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(44,62,80,0.10);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer; /* Zeigt an, dass es klickbar ist */
+  display: flex; /* Flexbox für Bild und Text */
+  flex-direction: column; /* Bild oben, Text unten */
+ 
+ 
+}
+/* Hover-Effekt, wenn über ein Portfolio-Element gefahren wird */
+.portfolio-item:hover { 
+  transform: translateY(-8px) scale(1.03);             /* Anheben und vergrößern */
+  box-shadow: 0 8px 32px rgba(44,62,80,0.16);        /* Stärkerer Schatten */
+  
+}
+
+/* Bild im Projektbereich , das die volle Breite einnimmt */
+.portfolio-item img {        
+  width: 100%; /* Volle Breite */
+  height: 280px; /* Feste Höhe für alle Bilder */
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #e0e7ef;
+  max-width: 90%; /* Verhindert Überlauf */
+ 
+}
+.portfolio-caption { /* Text unter dem Bild */
+  padding: 0.8rem; /* Innenabstand */
+  font-size: 1.3rem;
+  color: #092b4d;
+  background: #f3f6fa;
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* =========================
+   Kontakt-Bereich: Kontaktinformationen und Mail-Link
+   ========================= */
+.contact-section {
+  text-align: center;
+  margin-top: 5rem; /* Abstand nach oben */
+  padding: 2rem 1rem; /* Innenabstand */
+}
+.contact-mail {
+  color: #9dd6fa; /* Akzentfarbe */
+  font-weight: 600;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+/* =========================
+   Footer-Bereich: Moderner, responsiver Footer
+   ========================= */
+
+/* Kontaktbereich im Footer */
+.contact-section {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+.contact-mail {
+  color: #9dd6fa;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Moderner Footer: Abschluss der Seite */
+.footer-modern {
+  width: 100vw; /* Volle Fensterbreite */
+  position: relative; /* Für Pseudo-Elemente */
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  padding: 1.5rem 1rem 1.2rem 1rem;
+  background: linear-gradient(120deg, #25bcd6 60%, #052f47 100%);
+  color: #fff;
+  box-shadow: 0 -4px 24px rgba(30,64,175,0.13) inset;
+  font-size: 1.5rem;
+  overflow: hidden;
+}
+
+/* Glassmorphism Effekt im Footer */
+.footer-modern::before {
+  content: " ";
+  position: absolute;
+  inset: 0; /* Überdeckt gesamten Footer */
+
+  /* Hintergrund: Transparenter, verschwommener Effekt */
+
+
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 90vw;
+  height: 100%;
+  background: rgba(255,255,255,0.08);
+  filter: blur(12px);
+  z-index: 0;
+  border-radius: 2rem;
+  pointer-events: none;
+}
+
+/* Footer-Inhalt: Drei Spalten, zentriert */
+.footer-modern-container {
+  max-width: 1100px;
+  margin:calc(40vh - 200px) auto; /* Zentriert den Footer vertikal */
+  padding: 3rem; /* Innenabstand */
+  display:flex; /* Grid-Layout für Spalten */
+  flex-direction: column; /* Mobil: untereinander */
+  gap: 15rem; /* Sehr großer Abstand auf Mobil */
+  align-items: center;/* Zentriert die Spalten */
+  
+  justify-content: center; /* Zentriert den Inhalt */
+  position: relative;/* Für Pseudo-Elemente */
+  z-index: 1;/* Über dem Pseudo-Element */
+
+}
+
+.footer-modern-col h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.7rem;
+  color:  #25bcd6; /* Helle Akzentfarbe */
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* Kontakt-Link im Footer */
+.footer-modern-mail {
+  display: inline;
+  font-size: 1.2rem; /* Etwas größere Schrift */
+  margin-bottom: 0.5rem; /* Abstand nach unten */
+  margin-top: 0.3rem;
+  color: #fff;
+  text-decoration: underline;
+  font-weight: 600;
+  transition: color 0.2s;
+  letter-spacing: 0.5px;
+  vertical-align: middle;
+  text-align: center; /* Zentriert den Text in allen Browsern */
+
+}
+
+.footer-modern-mail:hover {
+  color: #8b0b1a;
+  text-align: center; /* Zentriert den Text beim Hover */
+}
+
+/* Über-Text und Herz-Icon */
+.footer-modern-highlight {
+  color:#8b0b1a;
+  font-size: 0.97em;
+  font-weight: 500;
+}
+.footer-heart {
+  color: #f83333;
+  font-size: 1.5em;
+  vertical-align: middle;
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1);}
+  50% { transform: scale(1.15);}
+}
+
+/* Social Media Icons im Footer */
+/* Flexbox für Social Media Icons */
+.footer-modern-social {
+  display:flex;
+  gap: 1.4rem;
+  margin-top: 0.7rem;
+  justify-content: center;
+ 
+}
+/* Social Media Links: Icons in runden Buttons */
+.footer-modern-social a {
+  background: rgba(255,255,255,0.13);
+  border-radius: 50%;
+  padding: 0.5rem;
+  box-shadow: 0 2px 12px rgba(30,64,175,0.13);
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Hover-Effekt für Social Media Links */
+.footer-modern-social a:hover {
+  background: whitesmoke;
+  transform: translateY(-4px) scale(1.5);
+  box-shadow: 0 6px 32px  #25bcd6(30,64,175,0.20);
+}
+/* Social Media Icons: Größe und Schatten */
+.footer-modern-social img {
+  width: 28px;
+  height: 28px;
+  filter: drop-shadow(0 2px 6px rgba(30,64,175,0.15));
+  opacity: 0.93;
+  transition: filter 0.2s, opacity 0.2s;
+}
+/* Hover-Effekt für Social Media Icons */
+.footer-modern-social a:hover img {
+  filter: none;
+  opacity: 1;
+}
+
+/* Unterer Bereich: Copyright-Zeile */
+.footer-modern-bottom {
+  border-top: 1.5px solid whitesmoke;
+  margin-top: 2.4rem;
+  padding-top: 1.1rem;
+  text-align: center;
+  font-size: 1.05rem;
+  color: #e0e7ef;
+  letter-spacing: 5px;
+  position: relative;
+  z-index: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   Responsive Header: Für mobile Geräte
+   ========================= */
+   @media (max-width: 700px) {
+    .header {
+      flex-direction: column; /* Elemente untereinander anordnen */
+      align-items: flex-start; /* Links ausrichten */
+      padding: 0.7rem 0.7rem; /* Weniger Abstand */
+    }
+    .header-title {
+      font-size: 1.5rem; /* Kleinere Schrift */
+      margin-bottom: 0.5rem; /* Abstand nach unten */
+    }
+    .header-nav {
+      gap: 1.2rem; /* Weniger Abstand zwischen Links */
+      font-size: 1rem; /* Kleinere Schrift */
+      width: 100%; /* Navigation nimmt gesamte Breite ein */
+      justify-content: flex-start; /* Links ausrichten */
+    }
+  }
+/* Ab 640px: 2 Spalten */
+@media (min-width: 640px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* Ab 900px: 3 Spalten */
+@media (min-width: 900px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, 1fr);/* 3 Spalten */
+  }
+}
+
+/* Abstand auf kleinen Bildschirmen reduzieren */
+@media (max-width: 480px) {
+  .footer-modern-container {
+    gap: 2rem;
+  }
+}
+/* Auf großen Bildschirmen: Spalten nebeneinander */
+@media (min-width: 600px) {
+  .footer-modern-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+}
+
+.footer-modern-col {
+  flex: 1;
+  min-width: 180px;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+
+/* Dark-Mode-Styles für Footer */
+@media (prefers-color-scheme: dark) {
+  .footer-modern {
+    background: linear-gradient(120deg, #9dd6fa 5%, #1e293b 80%);
+    color: #e0e7ef;
+  }
+  .footer-modern-col h3 {
+    color: #9dd6fa;
+  }
+  .footer-modern-bottom {
+    color: #a5b4fc;
+    border-top: 1.5px solid#9dd6fa;
+  }
+}
+
+/* =========================
+   Lightbox: Overlay zur Bildvergrößerung
+   ========================= */
+.lightbox-overlay {
+  display: none; /* Standardmäßig ausgeblendet */
+  position: fixed;
+  inset: 0; /* Überdeckt gesamten Bildschirm */
+  background: rgba(0,0,0,0.80); /* Dunkler Hintergrund */
+  justify-content: center;
+  align-items: center;
+  z-index: 1200; /* Über allem anderen */
+}
+.lightbox-overlay.active {
+  display: flex; /* Aktiv: sichtbar & zentriert */
+}
+.lightbox-overlay img {
+  width: 90vw;
+  max-width: 800px;
+  max-height: 80vh;
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  background: #fff;
+  padding: 0.5rem;
+}
+
+
+/* ============== Responsive Layout-Optimierung ============== */
+
+/* BODY & FONTS: Schriftgröße für mobile Geräte anpassen */
+html {
+  font-size: 16px;
+}
+@media (max-width: 600px) {
+  html {
+    font-size: 14px; /* Für sehr kleine Geräte kleinere Basisschrift */
+  }
+}
+@media (min-width: 1200px) {
+  html {
+    font-size: 18px; /* Für große Bildschirme größere Basisschrift */
+  }
+}
+
+/* HEADER: Navigation bei Mobile umstellen */
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.7rem 0.7rem;
+    gap: 0.7rem;
+  }
+  .header-nav {
+    flex-direction: column !important;
+    width: 100%;
+    gap: 1rem;
+    font-size: 1rem;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .header-nav a {
+    width: 100%;
+    text-align: left;
+    padding: 0.5em 0;
+  }
+}
+
+/* MAIN CONTENT: Ränder und max-width verringern auf Mobil */
+@media (max-width: 900px) {
+  .main-content {
+    padding: 1rem 0.3rem 0.5rem 0.3rem;
+    max-width: 100%;
+  }
+}
+
+/* ABOUT / PROFILBILD: Höhe und Abstand für kleine Displays anpassen */
+@media (max-width: 500px) {
+  .prof {
+    width: 150px;
+    height: 200px;
+    margin-top: 0.6rem;
+  }
+  .about-section, .about-text {
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+}
+
+/* SKILLS: Auf Mobil Spalten brechen schneller um, Karten werden größer */
+@media (max-width: 700px) {
+  .skills-list {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .skill-card {
+    width: 100%;
+    font-size: 1rem;
+    justify-content: left;
+    padding: 0.8rem 1rem;
+  }
+}
+
+/* PORTFOLIO: Grid-Spalten staffeln sich je nach Displaygröße */
+@media (max-width: 900px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr 1fr; /* Statt 3 jetzt 2 pro Zeile */
+  }
+}
+@media (max-width: 640px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr; /* Nur noch eine Spalte */
+  }
+  .portfolio-item img {
+    height: 140px;
+  }
+}
+
+/* FOOTER: Spalten untereinander auf kleinen Bildschirmen */
+@media (max-width: 600px) {
+  .footer-modern-container {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+}
+
+/* LIGHTBOX-BILD: Auf kleinen Displays Bildhöhe begrenzen */
+@media (max-width: 600px) {
+  .lightbox-overlay img {
+    max-width: 95vw;
+    max-height: 65vh;
+    padding: 0.15rem;
+  }
+}
+
+/* BUTTONS: Weniger Padding auf Mobile */
+@media (max-width: 480px) {
+  .header-nav a,
+  .skill-card {
+    padding: 0.4em 0.5em;
+  }
+}

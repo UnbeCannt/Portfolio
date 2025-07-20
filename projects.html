@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projekte – Hicham Setlaoui</title>
+    <link rel="stylesheet" href="styles.css" /> <!-- Verlinkung zur CSS-Datei -->
+  <!-- ===== Header & Navigation ===== -->
+  <header class="header">
+    <nav class="header-nav">
+        <a href="about.html">Über mich</a>
+        <a href="contact.html">Kontakt</a>
+        <a href="index.html">Startseite </a>
+    </nav>
+</header>
+
+
+<!--Lightbox CSS-Datei -->
+<body class="bg-light">
+
+</section>
+</div>
+<div id="lightbox-overlay" class="lightbox-overlay">
+  <img id="lightbox-img" src="" alt="Großansicht" />
+</div>
+<sect id="projects" class="projects-section">
+  <h2 class="section-title"> Projekt Demonstration</h2>
+  <ar>
+    <h3 class="project-title">MVC-Demo-Anwendung (PHP)</h3>
+    <p class="project-text">
+      Eine eigenständig entwickelte Webanwendung auf Basis des MVC-Patterns, die das Verwalten von Mitarbeitern über eine MySQL-Datenbank erlaubt.
+    </p>
+    <ul class="project-features">
+      <li><strong>Technologien:</strong> PHP, MySQL, HTML, CSS</li>
+      <li><strong>Funktionen:</strong> Mitarbeiter anlegen, anzeigen, suchen, bearbeiten</li>
+    </ul>
+    <section class="portfolio-section">
+      <h2 class="section-title">  MVC_Projekt</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <img src="img/indexOrdner.JPG" alt="ordner strucktur" />
+          <div class="portfolio-caption">Basis-strucktur </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/indexAfter.JPG" alt="Homepage nach dem Erstellen" />
+          <div class="portfolio-caption">Homepage nach dem Erstellen</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/ergebnissListe.JPG" alt="Ergebnisliste mit Filteroptionen " />
+          <div class="portfolio-caption">Ergebnisliste</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/neuesBüro.JPG" alt="Ergebnisliste mit Filteroptionen " />
+          <div class="portfolio-caption">Neues Büro</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/büroBearbeiten.JPG" alt="Create Seite" />
+          <div class="portfolio-caption">Büro bearbeiten</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/index.JPG" alt="Code für die Basis-PHP" />
+          <div class="portfolio-caption">Basis-PHP Code</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/model.JPG" alt="Code für das Model" />
+          <div class="portfolio-caption">Model Code</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/controller.JPG" alt="Code für den Controller" />
+          <div class="portfolio-caption">Controller Code</div>
+        </div>
+        <div class="portfolio-item">
+          <img src="img/view.JPG" alt="Code für das View" />
+          <div class="portfolio-caption">View Code</div>
+        </div>
+      </div>
+    </section>
+
+   <script>// Lightbox JS wie gehabt
+      const images = document.querySelectorAll('.portfolio-item img'); // Selektiere alle Bilder in der Portfolio-Sektion
+      const lightbox = document.getElementById('lightbox-overlay'); // Selektiere das Lightbox-Overlay
+      const lightboxImg = document.getElementById('lightbox-img'); // Selektiere das Lightbox-Bild
+      // Füge Event-Listener zu jedem Bild hinzu
+      images.forEach(img => { // Selektiere jedes Bild
+        img.addEventListener('click', function () { // Füge einen Klick-Event-Listener hinzu
+          lightboxImg.src = this.src; // Setze die Quelle des Lightbox-Bildes auf die Quelle des angeklickten Bildes
+          lightboxImg.alt = this.alt; // Setze den Alt-Text des Lightbox-Bildes
+          lightbox.classList.add('active'); // Füge die Klasse 'active' zum Lightbox-Overlay hinzu, um es anzuzeigen
+        });
+      });
+      lightbox.addEventListener('click', function (e) { // Füge einen Klick-Event-Listener zum Lightbox-Overlay hinzu
+        if (e.target === lightbox) { // Überprüfe, ob das Overlay selbst angeklickt wurde
+          lightbox.classList.remove('active');  // Entferne die Klasse 'active', um das Overlay auszublenden
+          lightboxImg.src = ''; // Setze die Quelle des Lightbox-Bildes zurück, um es zu leeren
+        }
+      });
+      document.addEventListener('keydown', function (e) { // Füge einen Keydown-Event-Listener zum Dokument hinzu
+        if (e.key === 'Escape') {  // Überprüfe, ob die Escape-Taste gedrückt wurde
+          lightbox.classList.remove('active'); // Entferne die Klasse 'active', um das Overlay auszublenden
+          lightboxImg.src = ''; // Setze die Quelle des Lightbox-Bildes zurück, um es zu leeren
+        }
+      });
+      </script>
+      

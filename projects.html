@@ -25,7 +25,7 @@
 </div>
 <sect id="projects" class="projects-section">
   <h2 class="section-title"> Projekt Demonstration</h2>
-  <ar>
+  
     <h3 class="project-title">MVC-Demo-Anwendung (PHP)</h3>
     <p class="project-text">
       Eine eigenständig entwickelte Webanwendung auf Basis des MVC-Patterns, die das Verwalten von Mitarbeitern über eine MySQL-Datenbank erlaubt.
@@ -76,6 +76,154 @@
       </div>
     </section>
 
+    <title>Projekt Dokumentation | Mitarbeiterverwaltung</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .github-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .info-card {
+            transition: all 0.3s ease;
+        }
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <div class="container mx-auto px-4 py-12 max-w-6xl">
+        <!-- Header Section -->
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold text-snow white-800 mb-4">Mitarbeiterverwaltungssystem</h1>
+            <p class="text-xl text-snow whithe -600 max-w-3xl mx-auto">Eine moderne Lösung zur effizienten Verwaltung von Mitarbeiterdaten mit erweiterten Funktionen und benutzerfreundlicher Oberfläche</p>
+        </header>
+
+        <!-- GitHub Link Section -->
+        <div class="flex justify-center mb-16">
+            <a href="https://github.com/dein-github-nutzername/dein-projekt" target="_blank" 
+               class="github-link flex items-center gap-3 bg-gray-900 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 hover:text-white hover:no-underline">
+                <i class="fab fa-github text-2xl"></i>
+                <span>Projekt auf GitHub erkunden</span>
+                <i class="fas fa-external-link-alt text-sm opacity-70"></i>
+            </a>
+        </div>
+
+        <!-- Project Information Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <!-- Project Description Card -->
+            <div class="info-card bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="feature-icon bg-blue-100 text-blue-600">
+                        <i class="fas fa-project-diagram text-2xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">Projektübersicht</h2>
+                </div>
+                <div class="space-y-4 text-gray-700">
+                    <p>Das Mitarbeiterverwaltungssystem ist eine umfassende Lösung für Unternehmen jeder Größe, die eine effiziente Verwaltung ihrer Belegschaft benötigen. Die Anwendung wurde mit Fokus auf Benutzerfreundlichkeit und Skalierbarkeit entwickelt.</p>
+                    
+                    <p>Kernfunktionen des Systems:</p>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Intuitive Benutzeroberfläche für einfache Navigation</li>
+                        <li>Komplette CRUD-Funktionalität (Erstellen, Lesen, Aktualisieren, Löschen) für Mitarbeiterdatensätze</li>
+                        <li>Erweiterte Such- und Filteroptionen</li>
+                        <li>Responsive Design für Nutzung auf allen Geräten</li>
+                        <li>Sicherer Login mit Authentifizierung</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Technical Details Card -->
+            <div class="info-card bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="feature-icon bg-purple-100 text-purple-600">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">Technische Implementierung</h2>
+                </div>
+                <div class="space-y-4 text-gray-700">
+                    <p>Das Projekt folgt dem bewährten MVC-Architekturmuster (Model-View-Controller), das eine klare Trennung der Verantwortlichkeiten ermöglicht und die Wartbarkeit des Codes deutlich verbessert.</p>
+                    
+                    <p>Technologie-Stack:</p>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><strong>Frontend:</strong> Modernes JavaScript mit React.js für dynamische Benutzeroberflächen</li>
+                        <li><strong>Backend:</strong> Node.js mit Express für robuste API-Endpunkte</li>
+                        <li><strong>Datenbank:</strong> MongoDB für flexible Datenspeicherung</li>
+                        <li><strong>Authentication:</strong> JWT (JSON Web Tokens) für sichere Benutzerauthentifizierung</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Future Improvements Section -->
+        <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 mb-16">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="feature-icon bg-green-100 text-green-600">
+                    <i class="fas fa-road text-2xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Zukünftige Entwicklungen</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-50 p-5 rounded-lg">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-user-shield text-blue-500"></i> Benutzerrollen & Berechtigungen
+                    </h3>
+                    <p class="text-gray-700">Geplant ist die Implementierung eines granularen Berechtigungssystems mit verschiedenen Benutzerrollen (Admin, Manager, Mitarbeiter), das organisationsspezifische Zugriffskontrollen ermöglicht.</p>
+                </div>
+                <div class="bg-gray-50 p-5 rounded-lg">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-plug text-purple-500"></i> API-Integrationen
+                    </h3>
+                    <p class="text-gray-700">Erweiterung der RESTful API für nahtlose Integration mit Drittanbieterdiensten wie Gehaltsabrechnungssystemen, Zeiterfassungstools und HR-Plattformen.</p>
+                </div>
+                <div class="bg-gray-50 p-5 rounded-lg">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-chart-line text-green-500"></i> Analytik-Dashboard
+                    </h3>
+                    <p class="text-gray-700">Entwicklung eines umfassenden Dashboards mit Visualisierungen für Mitarbeiterstatistiken, Abwesenheitsquoten, Leistungskennzahlen und mehr.</p>
+                </div>
+                <div class="bg-gray-50 p-5 rounded-lg">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-3 flex items-center gap-2">
+                        <i class="fas fa-mobile-alt text-yellow-500"></i> Mobile App
+                    </h3>
+                    <p class="text-gray-700">Native Mobile App für iOS und Android, die wichtige Funktionen wie Stempelung, Urlaubsanträge und Mitarbeiterkommunikation bietet.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contribution Section -->
+        <div class="bg-blue-50 p-8 rounded-xl border border-blue-100">
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <div class="flex-shrink-0">
+                    <div class="bg-blue-100 text-blue-600 rounded-full w-16 h-16 flex items-center justify-center">
+                        <i class="fas fa-hands-helping text-2xl"></i>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold text-gray-800 mb-2">Möchten Sie zum Projekt beitragen?</h2>
+                    <p class="text-gray-700 mb-4">Wir freuen uns über Entwickler, Designer und Enthusiasten, die helfen möchten, dieses Projekt zu verbessern. Besuchen Sie unser GitHub-Repository, um mehr über Beiträge zu erfahren.</p>
+                    <a href="https://github.com/dein-github-nutzername/dein-projekt" target="_blank" 
+                       class="inline-flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition-colors">
+                        <i class="fab fa-github"></i>
+                        Beitragsrichtlinien ansehen
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+  
    <script>// Lightbox JS wie gehabt
       const images = document.querySelectorAll('.portfolio-item img'); // Selektiere alle Bilder in der Portfolio-Sektion
       const lightbox = document.getElementById('lightbox-overlay'); // Selektiere das Lightbox-Overlay

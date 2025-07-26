@@ -472,18 +472,20 @@ body, html {
   margin-top: 0.3rem;
   color: #fff;
   text-decoration: underline;
-  font-weight: 600;
+  font-weight: 600;/* Fettere Schrift für bessere Lesbarkeit */
   transition: color 0.2s;
   letter-spacing: 0.5px;
-  vertical-align: middle;
+  vertical-align:auto; /* Vertikale Ausrichtung */
   text-align: center; /* Zentriert den Text in allen Browsern */
 
 }
 
 .footer-modern-mail:hover {
   color: #8b0b1a;
-  text-align: center; /* Zentriert den Text beim Hover */
+  text-align:center; /* Zentriert den Text beim Hover */
+
 }
+
 
 /* Über-Text und Herz-Icon */
 .footer-modern-highlight {
